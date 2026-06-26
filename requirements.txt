@@ -1,0 +1,7 @@
+openai-whisper
+moviepy==1.0.3
+Pillow
+numpy
+opencv-python
+imageio
+imageio-ffmpeg

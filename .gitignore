@@ -1,0 +1,9 @@
+venv
+.git
+output/
+__pycache__/
+images/
+audios/
+transcript/
+fonts/
+.DS_Store
